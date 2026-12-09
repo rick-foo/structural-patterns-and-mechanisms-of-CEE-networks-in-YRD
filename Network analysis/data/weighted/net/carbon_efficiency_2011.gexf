@@ -1,0 +1,779 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-02-23">
+    <creator>NetworkX 3.2.1</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="community" type="long" />
+      <attribute id="1" title="lat" type="double" />
+      <attribute id="2" title="lng" type="double" />
+      <attribute id="3" title="label_en" type="string" />
+      <attribute id="4" title="province" type="string" />
+    </attributes>
+    <nodes>
+      <node id="0" label="安庆">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="30.31" />
+          <attvalue for="2" value="117.02" />
+          <attvalue for="3" value="AQ" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="1" label="蚌埠">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="32.56" />
+          <attvalue for="2" value="117.21" />
+          <attvalue for="3" value="BB" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="2" label="亳州">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="33.52" />
+          <attvalue for="2" value="115.47" />
+          <attvalue for="3" value="BZ" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="3" label="池州">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="30.67" />
+          <attvalue for="2" value="117.48" />
+          <attvalue for="3" value="CZ3" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="4" label="滁州">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="32.18" />
+          <attvalue for="2" value="118.18" />
+          <attvalue for="3" value="CZ2" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="5" label="阜阳">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="32.54" />
+          <attvalue for="2" value="115.48" />
+          <attvalue for="3" value="FY" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="6" label="合肥">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="31.52" />
+          <attvalue for="2" value="117.17" />
+          <attvalue for="3" value="HF" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="7" label="淮北">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="33.57" />
+          <attvalue for="2" value="116.47" />
+          <attvalue for="3" value="HB" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="8" label="淮南">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="32.37" />
+          <attvalue for="2" value="116.58" />
+          <attvalue for="3" value="HN" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="9" label="黄山">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="29.43" />
+          <attvalue for="2" value="118.18" />
+          <attvalue for="3" value="HS" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="10" label="六安">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="31.44" />
+          <attvalue for="2" value="116.28" />
+          <attvalue for="3" value="LA" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="11" label="马鞍山">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="31.43" />
+          <attvalue for="2" value="118.28" />
+          <attvalue for="3" value="MAS" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="12" label="宿州">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="33.38" />
+          <attvalue for="2" value="116.58" />
+          <attvalue for="3" value="SZ2" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="13" label="铜陵">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="30.56" />
+          <attvalue for="2" value="117.48" />
+          <attvalue for="3" value="TL" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="14" label="芜湖">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="31.19" />
+          <attvalue for="2" value="118.22" />
+          <attvalue for="3" value="WH" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="15" label="宣城">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="30.95" />
+          <attvalue for="2" value="118.75" />
+          <attvalue for="3" value="XC" />
+          <attvalue for="4" value="Anhui" />
+        </attvalues>
+      </node>
+      <node id="16" label="常州">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="31.79" />
+          <attvalue for="2" value="119.95" />
+          <attvalue for="3" value="CZ" />
+          <attvalue for="4" value="Jiangsu" />
+        </attvalues>
+      </node>
+      <node id="17" label="淮安">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="33.62" />
+          <attvalue for="2" value="119.02" />
+          <attvalue for="3" value="HA" />
+          <attvalue for="4" value="Jiangsu" />
+        </attvalues>
+      </node>
+      <node id="18" label="连云港">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="34.59" />
+          <attvalue for="2" value="119.16" />
+          <attvalue for="3" value="LY" />
+          <attvalue for="4" value="Jiangsu" />
+        </attvalues>
+      </node>
+      <node id="19" label="南京">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="32.04" />
+          <attvalue for="2" value="118.78" />
+          <attvalue for="3" value="NJ" />
+          <attvalue for="4" value="Jiangsu" />
+        </attvalues>
+      </node>
+      <node id="20" label="南通">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="32.08" />
+          <attvalue for="2" value="121.05" />
+          <attvalue for="3" value="NT" />
+          <attvalue for="4" value="Jiangsu" />
+        </attvalues>
+      </node>
+      <node id="21" label="苏州">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="31.32" />
+          <attvalue for="2" value="120.62" />
+          <attvalue for="3" value="SZ" />
+          <attvalue for="4" value="Jiangsu" />
+        </attvalues>
+      </node>
+      <node id="22" label="宿迁">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="33.96" />
+          <attvalue for="2" value="118.3" />
+          <attvalue for="3" value="SQ" />
+          <attvalue for="4" value="Jiangsu" />
+        </attvalues>
+      </node>
+      <node id="23" label="泰州">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="32.49" />
+          <attvalue for="2" value="119.9" />
+          <attvalue for="3" value="TZ" />
+          <attvalue for="4" value="Jiangsu" />
+        </attvalues>
+      </node>
+      <node id="24" label="无锡">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="31.59" />
+          <attvalue for="2" value="120.29" />
+          <attvalue for="3" value="WX" />
+          <attvalue for="4" value="Jiangsu" />
+        </attvalues>
+      </node>
+      <node id="25" label="徐州">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="34.26" />
+          <attvalue for="2" value="117.2" />
+          <attvalue for="3" value="XZ" />
+          <attvalue for="4" value="Jiangsu" />
+        </attvalues>
+      </node>
+      <node id="26" label="盐城">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="33.38" />
+          <attvalue for="2" value="120.13" />
+          <attvalue for="3" value="YC" />
+          <attvalue for="4" value="Jiangsu" />
+        </attvalues>
+      </node>
+      <node id="27" label="扬州">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="32.39" />
+          <attvalue for="2" value="121.05" />
+          <attvalue for="3" value="YZ" />
+          <attvalue for="4" value="Jiangsu" />
+        </attvalues>
+      </node>
+      <node id="28" label="镇江">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="32.11" />
+          <attvalue for="2" value="119.27" />
+          <attvalue for="3" value="ZJ" />
+          <attvalue for="4" value="Jiangsu" />
+        </attvalues>
+      </node>
+      <node id="29" label="上海">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="31.14" />
+          <attvalue for="2" value="121.29" />
+          <attvalue for="3" value="SH" />
+          <attvalue for="4" value="Shanghai" />
+        </attvalues>
+      </node>
+      <node id="30" label="杭州">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="30.26" />
+          <attvalue for="2" value="120.19" />
+          <attvalue for="3" value="HZ" />
+          <attvalue for="4" value="Zhejiang" />
+        </attvalues>
+      </node>
+      <node id="31" label="湖州">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="30.86" />
+          <attvalue for="2" value="120.1" />
+          <attvalue for="3" value="HZ2" />
+          <attvalue for="4" value="Zhejiang" />
+        </attvalues>
+      </node>
+      <node id="32" label="嘉兴">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="30.77" />
+          <attvalue for="2" value="120.76" />
+          <attvalue for="3" value="JX" />
+          <attvalue for="4" value="Zhejiang" />
+        </attvalues>
+      </node>
+      <node id="33" label="金华">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="29.12" />
+          <attvalue for="2" value="119.64" />
+          <attvalue for="3" value="JH" />
+          <attvalue for="4" value="Zhejiang" />
+        </attvalues>
+      </node>
+      <node id="34" label="丽水">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="28.45" />
+          <attvalue for="2" value="119.92" />
+          <attvalue for="3" value="LS" />
+          <attvalue for="4" value="Zhejiang" />
+        </attvalues>
+      </node>
+      <node id="35" label="宁波">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="29.86" />
+          <attvalue for="2" value="121.56" />
+          <attvalue for="3" value="NB" />
+          <attvalue for="4" value="Zhejiang" />
+        </attvalues>
+      </node>
+      <node id="36" label="衢州">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="28.97" />
+          <attvalue for="2" value="118.88" />
+          <attvalue for="3" value="QZ" />
+          <attvalue for="4" value="Zhejiang" />
+        </attvalues>
+      </node>
+      <node id="37" label="绍兴">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="30.01" />
+          <attvalue for="2" value="120.58" />
+          <attvalue for="3" value="SX" />
+          <attvalue for="4" value="Zhejiang" />
+        </attvalues>
+      </node>
+      <node id="38" label="台州">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="28.7" />
+          <attvalue for="2" value="121.4" />
+          <attvalue for="3" value="TZ2" />
+          <attvalue for="4" value="Zhejiang" />
+        </attvalues>
+      </node>
+      <node id="39" label="温州">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="28.01" />
+          <attvalue for="2" value="120.65" />
+          <attvalue for="3" value="WZ" />
+          <attvalue for="4" value="Zhejiang" />
+        </attvalues>
+      </node>
+      <node id="40" label="舟山">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="30.0" />
+          <attvalue for="2" value="122.12" />
+          <attvalue for="3" value="ZS" />
+          <attvalue for="4" value="Zhejiang" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="0" target="6" id="0" weight="0.2053653643321585" />
+      <edge source="0" target="13" id="1" weight="0.8133462747371292" />
+      <edge source="0" target="16" id="2" weight="0.0226160486370374" />
+      <edge source="0" target="19" id="3" weight="0.0648254891894212" />
+      <edge source="0" target="21" id="4" weight="0.0737050543663077" />
+      <edge source="0" target="24" id="5" weight="0.0598765748532346" />
+      <edge source="0" target="28" id="6" weight="0.0385744860941958" />
+      <edge source="0" target="29" id="7" weight="0.0989718487017269" />
+      <edge source="0" target="30" id="8" weight="0.2703809565598007" />
+      <edge source="0" target="35" id="9" weight="0.1966534438255278" />
+      <edge source="0" target="37" id="10" weight="0.2416813929963607" />
+      <edge source="1" target="6" id="11" weight="0.1703956210992425" />
+      <edge source="1" target="16" id="12" weight="0.014927490773184" />
+      <edge source="1" target="19" id="13" weight="0.0721416883952354" />
+      <edge source="1" target="21" id="14" weight="0.0370831035193763" />
+      <edge source="1" target="24" id="15" weight="0.0342284672110425" />
+      <edge source="1" target="25" id="16" weight="0.0826208368024394" />
+      <edge source="1" target="27" id="17" weight="0.0276061500415175" />
+      <edge source="1" target="28" id="18" weight="0.0398208927266117" />
+      <edge source="1" target="29" id="19" weight="0.0498752298788288" />
+      <edge source="1" target="30" id="20" weight="0.0821482190034632" />
+      <edge source="2" target="6" id="21" weight="0.0979574340887281" />
+      <edge source="2" target="16" id="22" weight="0.0108359967938787" />
+      <edge source="2" target="19" id="23" weight="0.0318971660255896" />
+      <edge source="2" target="21" id="24" weight="0.0293453024619205" />
+      <edge source="2" target="24" id="25" weight="0.0244679874569766" />
+      <edge source="2" target="25" id="26" weight="0.3577111855946349" />
+      <edge source="2" target="27" id="27" weight="0.0189310201690434" />
+      <edge source="2" target="28" id="28" weight="0.0234789462631523" />
+      <edge source="2" target="29" id="29" weight="0.0487498443937191" />
+      <edge source="2" target="30" id="30" weight="0.0748213652279225" />
+      <edge source="2" target="35" id="31" weight="0.0788308854399792" />
+      <edge source="3" target="6" id="32" weight="0.0663260057300842" />
+      <edge source="3" target="13" id="33" weight="1.0" />
+      <edge source="3" target="16" id="34" weight="0.0085314385736488" />
+      <edge source="3" target="19" id="35" weight="0.027218344983006" />
+      <edge source="3" target="21" id="36" weight="0.0270123369988601" />
+      <edge source="3" target="24" id="37" weight="0.0225478892491943" />
+      <edge source="3" target="28" id="38" weight="0.0147937689984468" />
+      <edge source="3" target="29" id="39" weight="0.0334021562284884" />
+      <edge source="3" target="30" id="40" weight="0.1035409875910137" />
+      <edge source="3" target="37" id="41" weight="0.0881722827062464" />
+      <edge source="4" target="11" id="42" weight="0.2946334101808858" />
+      <edge source="4" target="16" id="43" weight="0.06104773748844" />
+      <edge source="4" target="19" id="44" weight="1.0" />
+      <edge source="4" target="21" id="45" weight="0.1147782636852486" />
+      <edge source="4" target="24" id="46" weight="0.1177262655810011" />
+      <edge source="4" target="27" id="47" weight="0.157366906521359" />
+      <edge source="4" target="28" id="48" weight="0.2254287740876538" />
+      <edge source="4" target="29" id="49" weight="0.1342119012579873" />
+      <edge source="5" target="6" id="50" weight="0.2730486726803706" />
+      <edge source="5" target="13" id="51" weight="0.0959925530381628" />
+      <edge source="5" target="16" id="52" weight="0.0158761553372134" />
+      <edge source="5" target="19" id="53" weight="0.0539030938424361" />
+      <edge source="5" target="21" id="54" weight="0.0409378789210663" />
+      <edge source="5" target="24" id="55" weight="0.0343192597493001" />
+      <edge source="5" target="25" id="56" weight="0.2223370164337005" />
+      <edge source="5" target="27" id="57" weight="0.0278109455905179" />
+      <edge source="5" target="28" id="58" weight="0.0351443006433251" />
+      <edge source="5" target="29" id="59" weight="0.0658863175304044" />
+      <edge source="5" target="30" id="60" weight="0.1166160979008195" />
+      <edge source="5" target="35" id="61" weight="0.1163684014442992" />
+      <edge source="5" target="37" id="62" weight="0.1180154583524452" />
+      <edge source="6" target="0" id="63" weight="0.2384280845874812" />
+      <edge source="6" target="1" id="64" weight="0.2971971462527852" />
+      <edge source="6" target="4" id="65" weight="0.0416987316075657" />
+      <edge source="6" target="5" id="66" weight="0.5581330977163685" />
+      <edge source="6" target="8" id="67" weight="0.4841644619099289" />
+      <edge source="6" target="10" id="68" weight="1.0" />
+      <edge source="6" target="12" id="69" weight="0.1639983936539769" />
+      <edge source="6" target="13" id="70" weight="0.1808033378199662" />
+      <edge source="6" target="19" id="71" weight="0.0607766038006758" />
+      <edge source="6" target="21" id="72" weight="0.0477636819737549" />
+      <edge source="6" target="24" id="73" weight="0.0458952618163587" />
+      <edge source="6" target="29" id="74" weight="0.043310515446895" />
+      <edge source="6" target="30" id="75" weight="0.0870129759754255" />
+      <edge source="7" target="2" id="76" weight="0.070010614874256" />
+      <edge source="7" target="12" id="77" weight="0.1084011829426915" />
+      <edge source="7" target="16" id="78" weight="0.0033178060465264" />
+      <edge source="7" target="19" id="79" weight="0.0112797928204941" />
+      <edge source="7" target="21" id="80" weight="0.0092349484590964" />
+      <edge source="7" target="24" id="81" weight="0.008106754627328" />
+      <edge source="7" target="25" id="82" weight="0.2985752350681604" />
+      <edge source="7" target="28" id="83" weight="0.0079023540360536" />
+      <edge source="7" target="29" id="84" weight="0.0136141586120921" />
+      <edge source="7" target="30" id="85" weight="0.0215669881992567" />
+      <edge source="8" target="5" id="86" weight="0.0937550892764658" />
+      <edge source="8" target="6" id="87" weight="0.1086647581294996" />
+      <edge source="8" target="10" id="88" weight="0.029559838927368" />
+      <edge source="8" target="13" id="89" weight="0.0414918683919548" />
+      <edge source="8" target="16" id="90" weight="0.0056340694330797" />
+      <edge source="8" target="19" id="91" weight="0.0282402356463845" />
+      <edge source="8" target="21" id="92" weight="0.0152280195262366" />
+      <edge source="8" target="24" id="93" weight="0.0139551375785547" />
+      <edge source="8" target="27" id="94" weight="0.0081596139842295" />
+      <edge source="8" target="28" id="95" weight="0.0141534441000904" />
+      <edge source="8" target="29" id="96" weight="0.0193701024240091" />
+      <edge source="8" target="30" id="97" weight="0.0367457669888429" />
+      <edge source="9" target="13" id="98" weight="0.1545953330270603" />
+      <edge source="9" target="16" id="99" weight="0.0174714885414687" />
+      <edge source="9" target="19" id="100" weight="0.0290871386497869" />
+      <edge source="9" target="21" id="101" weight="0.0785128086300885" />
+      <edge source="9" target="24" id="102" weight="0.0576849329419948" />
+      <edge source="9" target="29" id="103" weight="0.1020453071273145" />
+      <edge source="9" target="30" id="104" weight="0.3985013704411543" />
+      <edge source="9" target="33" id="105" weight="0.0888722065694998" />
+      <edge source="9" target="35" id="106" weight="0.2094602357104052" />
+      <edge source="9" target="37" id="107" weight="0.3284988574373091" />
+      <edge source="10" target="6" id="108" weight="1.0" />
+      <edge source="10" target="13" id="109" weight="0.2345171505301137" />
+      <edge source="10" target="16" id="110" weight="0.0165356232585101" />
+      <edge source="10" target="19" id="111" weight="0.0669642520514019" />
+      <edge source="10" target="21" id="112" weight="0.0422033344744303" />
+      <edge source="10" target="24" id="113" weight="0.0359079462517487" />
+      <edge source="10" target="27" id="114" weight="0.0258125292278524" />
+      <edge source="10" target="28" id="115" weight="0.0360105834355137" />
+      <edge source="10" target="29" id="116" weight="0.0616726503709677" />
+      <edge source="10" target="30" id="117" weight="0.1356804867586414" />
+      <edge source="11" target="4" id="118" weight="0.0599437564441369" />
+      <edge source="11" target="14" id="119" weight="0.085886934895428" />
+      <edge source="11" target="15" id="120" weight="0.1007968751393577" />
+      <edge source="11" target="16" id="121" weight="0.0129384535647332" />
+      <edge source="11" target="19" id="122" weight="0.2034519995791903" />
+      <edge source="11" target="21" id="123" weight="0.0434175113437463" />
+      <edge source="11" target="24" id="124" weight="0.0485466404822289" />
+      <edge source="11" target="28" id="125" weight="0.0303490041536616" />
+      <edge source="11" target="29" id="126" weight="0.0294714935795481" />
+      <edge source="12" target="6" id="127" weight="0.1415933480385322" />
+      <edge source="12" target="7" id="128" weight="0.363061534282792" />
+      <edge source="12" target="16" id="129" weight="0.0151841965216919" />
+      <edge source="12" target="19" id="130" weight="0.0543020321116947" />
+      <edge source="12" target="21" id="131" weight="0.0372288652814669" />
+      <edge source="12" target="24" id="132" weight="0.0325901370786181" />
+      <edge source="12" target="25" id="133" weight="1.0" />
+      <edge source="12" target="27" id="134" weight="0.0301249438721278" />
+      <edge source="12" target="28" id="135" weight="0.0375760161038913" />
+      <edge source="12" target="29" id="136" weight="0.0581536974848633" />
+      <edge source="12" target="30" id="137" weight="0.0900896508384179" />
+      <edge source="13" target="0" id="138" weight="0.8141732950122758" />
+      <edge source="13" target="3" id="139" weight="1.0" />
+      <edge source="13" target="4" id="140" weight="0.0205117788383797" />
+      <edge source="13" target="6" id="141" weight="0.1558897660676959" />
+      <edge source="13" target="10" id="142" weight="0.2022021505565637" />
+      <edge source="13" target="14" id="143" weight="0.3247717523740354" />
+      <edge source="13" target="15" id="144" weight="0.2386308639441704" />
+      <edge source="14" target="4" id="145" weight="0.0165469357778931" />
+      <edge source="14" target="13" id="146" weight="0.4435171943261978" />
+      <edge source="14" target="15" id="147" weight="0.1538029383568763" />
+      <edge source="14" target="16" id="148" weight="0.0262447546271674" />
+      <edge source="14" target="19" id="149" weight="0.1428988985457533" />
+      <edge source="14" target="21" id="150" weight="0.0824090583107981" />
+      <edge source="14" target="24" id="151" weight="0.0825997995727891" />
+      <edge source="14" target="28" id="152" weight="0.0482989833676409" />
+      <edge source="14" target="29" id="153" weight="0.0683488231471545" />
+      <edge source="14" target="30" id="154" weight="0.1840419971073006" />
+      <edge source="15" target="11" id="155" weight="0.0625481215896127" />
+      <edge source="15" target="13" id="156" weight="0.2776975898243733" />
+      <edge source="15" target="14" id="157" weight="0.1310623397702199" />
+      <edge source="15" target="16" id="158" weight="0.0288175567740351" />
+      <edge source="15" target="19" id="159" weight="0.0772823759379633" />
+      <edge source="15" target="21" id="160" weight="0.0772350375107182" />
+      <edge source="15" target="24" id="161" weight="0.0703869712257481" />
+      <edge source="15" target="28" id="162" weight="0.0422794293767799" />
+      <edge source="15" target="29" id="163" weight="0.0735300061215152" />
+      <edge source="15" target="30" id="164" weight="0.3088740994136986" />
+      <edge source="15" target="35" id="165" weight="0.1419274577076202" />
+      <edge source="15" target="37" id="166" weight="0.2117662308506968" />
+      <edge source="16" target="4" id="167" weight="0.0916138176112697" />
+      <edge source="16" target="20" id="168" weight="0.072979552590953" />
+      <edge source="16" target="21" id="169" weight="0.2160837587133458" />
+      <edge source="16" target="23" id="170" weight="0.2524261272707982" />
+      <edge source="16" target="24" id="171" weight="0.8366706218659874" />
+      <edge source="16" target="26" id="172" weight="0.2577909280179017" />
+      <edge source="16" target="27" id="173" weight="0.13711255133297" />
+      <edge source="17" target="16" id="174" weight="0.0321048124899527" />
+      <edge source="17" target="19" id="175" weight="0.0831027193067502" />
+      <edge source="17" target="21" id="176" weight="0.0854891826714496" />
+      <edge source="17" target="23" id="177" weight="0.0276715873924841" />
+      <edge source="17" target="24" id="178" weight="0.0857004864646374" />
+      <edge source="17" target="27" id="179" weight="0.0639377359237641" />
+      <edge source="17" target="28" id="180" weight="0.0941350069868579" />
+      <edge source="17" target="29" id="181" weight="0.1062137264744456" />
+      <edge source="17" target="30" id="182" weight="0.1137838694698762" />
+      <edge source="18" target="16" id="183" weight="0.013285691903578" />
+      <edge source="18" target="19" id="184" weight="0.0284040105476972" />
+      <edge source="18" target="21" id="185" weight="0.0423488668319746" />
+      <edge source="18" target="24" id="186" weight="0.0379123840034676" />
+      <edge source="18" target="27" id="187" weight="0.0188528327093047" />
+      <edge source="18" target="28" id="188" weight="0.0292019369580822" />
+      <edge source="18" target="29" id="189" weight="0.0631921052902375" />
+      <edge source="18" target="30" id="190" weight="0.0660964865425256" />
+      <edge source="18" target="35" id="191" weight="0.076202517043788" />
+      <edge source="19" target="1" id="192" weight="1.0" />
+      <edge source="19" target="4" id="193" weight="1.0" />
+      <edge source="19" target="10" id="194" weight="0.5321946630961353" />
+      <edge source="19" target="11" id="195" weight="1.0" />
+      <edge source="19" target="14" id="196" weight="0.9645239138491568" />
+      <edge source="19" target="15" id="197" weight="0.6121407616925556" />
+      <edge source="19" target="17" id="198" weight="0.5406236744287319" />
+      <edge source="19" target="22" id="199" weight="0.5552164502303614" />
+      <edge source="19" target="24" id="200" weight="0.0669714946025998" />
+      <edge source="19" target="26" id="201" weight="0.2168345460738243" />
+      <edge source="19" target="27" id="202" weight="0.1724470638062991" />
+      <edge source="20" target="16" id="203" weight="0.087226144534859" />
+      <edge source="20" target="21" id="204" weight="1.0" />
+      <edge source="20" target="24" id="205" weight="1.0" />
+      <edge source="20" target="29" id="206" weight="0.7026956557982967" />
+      <edge source="21" target="16" id="207" weight="0.2117267564430894" />
+      <edge source="21" target="20" id="208" weight="0.8198004238435497" />
+      <edge source="21" target="23" id="209" weight="0.5757422581022108" />
+      <edge source="21" target="26" id="210" weight="0.8198852121996196" />
+      <edge source="21" target="27" id="211" weight="0.384186529083759" />
+      <edge source="21" target="29" id="212" weight="1.0" />
+      <edge source="21" target="31" id="213" weight="1.0" />
+      <edge source="21" target="32" id="214" weight="1.0" />
+      <edge source="22" target="16" id="215" weight="0.0338227145162317" />
+      <edge source="22" target="19" id="216" weight="0.0900933977759983" />
+      <edge source="22" target="21" id="217" weight="0.098370238552788" />
+      <edge source="22" target="24" id="218" weight="0.0904677424593538" />
+      <edge source="22" target="25" id="219" weight="0.2468659741551005" />
+      <edge source="22" target="27" id="220" weight="0.0618681098890376" />
+      <edge source="22" target="28" id="221" weight="0.0818754297780712" />
+      <edge source="22" target="29" id="222" weight="0.1391310703443655" />
+      <edge source="22" target="30" id="223" weight="0.1494980501789826" />
+      <edge source="23" target="16" id="224" weight="0.1113945907591302" />
+      <edge source="23" target="19" id="225" weight="0.0761874795533365" />
+      <edge source="23" target="21" id="226" weight="0.2593010563595871" />
+      <edge source="23" target="24" id="227" weight="0.3692192346751998" />
+      <edge source="23" target="28" id="228" weight="0.3015325505393441" />
+      <edge source="23" target="29" id="229" weight="0.1762421406097793" />
+      <edge source="24" target="4" id="230" weight="0.211159320558611" />
+      <edge source="24" target="16" id="231" weight="1.0" />
+      <edge source="24" target="20" id="232" weight="1.0" />
+      <edge source="24" target="23" id="233" weight="1.0" />
+      <edge source="24" target="26" id="234" weight="1.0" />
+      <edge source="24" target="27" id="235" weight="0.6742107120732197" />
+      <edge source="24" target="29" id="236" weight="0.5976292702491692" />
+      <edge source="24" target="31" id="237" weight="0.7108359902814618" />
+      <edge source="24" target="32" id="238" weight="0.3785085316676516" />
+      <edge source="25" target="2" id="239" weight="0.8854685642909813" />
+      <edge source="25" target="5" id="240" weight="0.3923853080120824" />
+      <edge source="25" target="7" id="241" weight="1.0" />
+      <edge source="25" target="12" id="242" weight="1.0" />
+      <edge source="25" target="16" id="243" weight="0.0110968476836782" />
+      <edge source="25" target="19" id="244" weight="0.0315653393238851" />
+      <edge source="25" target="21" id="245" weight="0.0420974626418991" />
+      <edge source="25" target="22" id="246" weight="0.1652746924723447" />
+      <edge source="25" target="24" id="247" weight="0.0381567185272423" />
+      <edge source="25" target="28" id="248" weight="0.0237093345100574" />
+      <edge source="25" target="29" id="249" weight="0.0523585674965357" />
+      <edge source="25" target="30" id="250" weight="0.0680371942111584" />
+      <edge source="26" target="16" id="251" weight="0.0776714035597209" />
+      <edge source="26" target="19" id="252" weight="0.098042280873878" />
+      <edge source="26" target="21" id="253" weight="0.2521116750295482" />
+      <edge source="26" target="23" id="254" weight="0.0679979269273277" />
+      <edge source="26" target="24" id="255" weight="0.2520856029231682" />
+      <edge source="26" target="27" id="256" weight="0.0990831483065939" />
+      <edge source="26" target="28" id="257" weight="0.1625951028604581" />
+      <edge source="26" target="29" id="258" weight="0.3223316391041057" />
+      <edge source="26" target="30" id="259" weight="0.2290956122403102" />
+      <edge source="27" target="4" id="260" weight="0.0939614531410951" />
+      <edge source="27" target="16" id="261" weight="0.054553437483221" />
+      <edge source="27" target="19" id="262" weight="0.1029655920888028" />
+      <edge source="27" target="21" id="263" weight="0.1560031700089271" />
+      <edge source="27" target="24" id="264" weight="0.2244373216835115" />
+      <edge source="27" target="26" id="265" weight="0.1308432079874226" />
+      <edge source="27" target="28" id="266" weight="1.0" />
+      <edge source="27" target="29" id="267" weight="0.0822615576283923" />
+      <edge source="28" target="4" id="268" weight="0.1346001879386037" />
+      <edge source="28" target="17" id="269" weight="0.3656514508831875" />
+      <edge source="28" target="21" id="270" weight="0.0574381619672746" />
+      <edge source="28" target="23" id="271" weight="0.2718625038738795" />
+      <edge source="28" target="24" id="272" weight="0.0995143475389439" />
+      <edge source="28" target="26" id="273" weight="0.214713250687973" />
+      <edge source="28" target="27" id="274" weight="1.0" />
+      <edge source="29" target="4" id="275" weight="0.0894440617542935" />
+      <edge source="29" target="20" id="276" weight="0.2610903766489273" />
+      <edge source="29" target="21" id="277" weight="0.4532266696922563" />
+      <edge source="29" target="23" id="278" weight="0.1773572872304492" />
+      <edge source="29" target="24" id="279" weight="0.2220523920679649" />
+      <edge source="29" target="26" id="280" weight="0.4750928448106347" />
+      <edge source="29" target="31" id="281" weight="0.1550813521822234" />
+      <edge source="29" target="32" id="282" weight="0.2466346823319363" />
+      <edge source="30" target="0" id="283" weight="0.511150645570063" />
+      <edge source="30" target="4" id="284" weight="0.0468080399191365" />
+      <edge source="30" target="9" id="285" weight="0.7072279078593324" />
+      <edge source="30" target="14" id="286" weight="0.254516631433094" />
+      <edge source="30" target="15" id="287" weight="0.5012650639886315" />
+      <edge source="30" target="20" id="288" weight="0.0239287505860684" />
+      <edge source="30" target="21" id="289" weight="0.0937719007188955" />
+      <edge source="30" target="24" id="290" weight="0.0667807804036847" />
+      <edge source="30" target="31" id="291" weight="0.2540669076672232" />
+      <edge source="30" target="32" id="292" weight="0.1074496350076797" />
+      <edge source="30" target="33" id="293" weight="0.8817382960802419" />
+      <edge source="30" target="34" id="294" weight="0.7178126564379492" />
+      <edge source="30" target="36" id="295" weight="0.8546061419602727" />
+      <edge source="30" target="38" id="296" weight="0.5255871154764482" />
+      <edge source="30" target="39" id="297" weight="0.5699469663697412" />
+      <edge source="31" target="16" id="298" weight="0.0331669265634916" />
+      <edge source="31" target="21" id="299" weight="0.5484309840949654" />
+      <edge source="31" target="24" id="300" weight="0.3195946713144815" />
+      <edge source="31" target="29" id="301" weight="0.1876575768363878" />
+      <edge source="31" target="30" id="302" weight="1.0" />
+      <edge source="32" target="21" id="303" weight="0.6528025727476489" />
+      <edge source="32" target="24" id="304" weight="0.2025655879486698" />
+      <edge source="32" target="29" id="305" weight="0.3552389255125028" />
+      <edge source="32" target="30" id="306" weight="0.5034040643321921" />
+      <edge source="33" target="16" id="307" weight="0.0142763187070863" />
+      <edge source="33" target="21" id="308" weight="0.122148283240412" />
+      <edge source="33" target="24" id="309" weight="0.0802451099687641" />
+      <edge source="33" target="29" id="310" weight="0.1454747153000371" />
+      <edge source="33" target="30" id="311" weight="0.7729599406847277" />
+      <edge source="33" target="35" id="312" weight="0.5216778821988992" />
+      <edge source="33" target="37" id="313" weight="0.8322529553010788" />
+      <edge source="34" target="16" id="314" weight="0.0083625351106516" />
+      <edge source="34" target="19" id="315" weight="0.0101138981688211" />
+      <edge source="34" target="21" id="316" weight="0.0596065829603959" />
+      <edge source="34" target="24" id="317" weight="0.0382537315630759" />
+      <edge source="34" target="29" id="318" weight="0.0908433798312561" />
+      <edge source="34" target="30" id="319" weight="0.30706848983041" />
+      <edge source="34" target="33" id="320" weight="0.0708529029289802" />
+      <edge source="34" target="35" id="321" weight="0.3719786881578399" />
+      <edge source="34" target="37" id="322" weight="0.4018186479418262" />
+      <edge source="35" target="0" id="323" weight="0.1802851617168252" />
+      <edge source="35" target="4" id="324" weight="0.0174464335966414" />
+      <edge source="35" target="15" id="325" weight="0.1116960931001504" />
+      <edge source="35" target="20" id="326" weight="0.011578783357702" />
+      <edge source="35" target="21" id="327" weight="0.0350263972814334" />
+      <edge source="35" target="24" id="328" weight="0.0227020154079644" />
+      <edge source="35" target="26" id="329" weight="0.051847425684426" />
+      <edge source="35" target="31" id="330" weight="0.0265881967616011" />
+      <edge source="35" target="32" id="331" weight="0.0315161410708859" />
+      <edge source="35" target="33" id="332" weight="0.2885830074682971" />
+      <edge source="35" target="34" id="333" weight="0.421676628627791" />
+      <edge source="35" target="36" id="334" weight="0.3050798059850273" />
+      <edge source="35" target="38" id="335" weight="1.0" />
+      <edge source="35" target="39" id="336" weight="0.537855444618605" />
+      <edge source="36" target="16" id="337" weight="0.0072625662828559" />
+      <edge source="36" target="19" id="338" weight="0.0112878405633486" />
+      <edge source="36" target="21" id="339" weight="0.0413388203540921" />
+      <edge source="36" target="24" id="340" weight="0.0286292958471916" />
+      <edge source="36" target="29" id="341" weight="0.0548715441151207" />
+      <edge source="36" target="30" id="342" weight="0.2535443895028147" />
+      <edge source="36" target="33" id="343" weight="0.0577667517598622" />
+      <edge source="36" target="35" id="344" weight="0.1866447775320559" />
+      <edge source="36" target="37" id="345" weight="0.2529812349114207" />
+      <edge source="37" target="0" id="346" weight="0.2104513117199245" />
+      <edge source="37" target="4" id="347" weight="0.0187973492701788" />
+      <edge source="37" target="9" id="348" weight="0.2685338523282395" />
+      <edge source="37" target="15" id="349" weight="0.1582990323101589" />
+      <edge source="37" target="21" id="350" weight="0.0641808836810676" />
+      <edge source="37" target="24" id="351" weight="0.0398703863672009" />
+      <edge source="37" target="30" id="352" weight="0.0891840626919585" />
+      <edge source="37" target="31" id="353" weight="0.0456569291031765" />
+      <edge source="37" target="32" id="354" weight="0.0361695454185838" />
+      <edge source="37" target="33" id="355" weight="0.4372941534697835" />
+      <edge source="37" target="34" id="356" weight="0.4326548281013369" />
+      <edge source="37" target="36" id="357" weight="0.3927678407914572" />
+      <edge source="37" target="38" id="358" weight="0.402398599232519" />
+      <edge source="37" target="39" id="359" weight="0.3656033753475967" />
+      <edge source="38" target="21" id="360" weight="0.0669319871901402" />
+      <edge source="38" target="24" id="361" weight="0.0404420104184495" />
+      <edge source="38" target="29" id="362" weight="0.1134398935389034" />
+      <edge source="38" target="30" id="363" weight="0.2548768107713969" />
+      <edge source="38" target="35" id="364" weight="1.0" />
+      <edge source="38" target="37" id="365" weight="0.4236492737527187" />
+      <edge source="38" target="40" id="366" weight="1.0" />
+      <edge source="39" target="16" id="367" weight="0.0086891779339091" />
+      <edge source="39" target="19" id="368" weight="0.0106582622702865" />
+      <edge source="39" target="21" id="369" weight="0.0691275705611027" />
+      <edge source="39" target="24" id="370" weight="0.0442757321793556" />
+      <edge source="39" target="29" id="371" weight="0.1086379615737976" />
+      <edge source="39" target="30" id="372" weight="0.2827584916208083" />
+      <edge source="39" target="35" id="373" weight="0.5502514111899283" />
+      <edge source="39" target="37" id="374" weight="0.393781943737455" />
+      <edge source="39" target="40" id="375" weight="0.5959138693073961" />
+      <edge source="40" target="0" id="376" weight="0.0439110450999263" />
+      <edge source="40" target="4" id="377" weight="0.0045405479450688" />
+      <edge source="40" target="10" id="378" weight="0.0237374330852755" />
+      <edge source="40" target="15" id="379" weight="0.0247806082057997" />
+      <edge source="40" target="20" id="380" weight="0.0034700164521927" />
+      <edge source="40" target="21" id="381" weight="0.0086870191277058" />
+      <edge source="40" target="24" id="382" weight="0.0057724731980521" />
+      <edge source="40" target="26" id="383" weight="0.0157756313395519" />
+      <edge source="40" target="31" id="384" weight="0.005548538339571" />
+      <edge source="40" target="32" id="385" weight="0.0063757040235087" />
+      <edge source="40" target="33" id="386" weight="0.0550415204566812" />
+      <edge source="40" target="34" id="387" weight="0.0868124078584821" />
+      <edge source="40" target="36" id="388" weight="0.063649516465362" />
+      <edge source="40" target="38" id="389" weight="0.2035233940655839" />
+      <edge source="40" target="39" id="390" weight="0.1185501844749678" />
+    </edges>
+  </graph>
+</gexf>
